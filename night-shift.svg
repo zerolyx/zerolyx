@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 210" width="960" height="210">
+<defs><linearGradient id="sky" x2="1" y2=".3"><stop stop-color="#222448"/><stop offset="1" stop-color="#625690"/></linearGradient></defs>
+<rect width="960" height="210" rx="24" fill="url(#sky)"/>
+<g fill="#ffe4b3"><path d="M865 22a43 43 0 1 0 47 57A44 44 0 0 1 865 22"/>
+<path transform="translate(38 40)" d="M0-10Q1 0 8 0Q1 1 0 10Q-1 1-8 0Q-1 0 0-10"/><path transform="translate(524 66)" d="M0-10Q1 0 8 0Q1 1 0 10Q-1 1-8 0Q-1 0 0-10"/><path transform="translate(615 139)" d="M0-10Q1 0 8 0Q1 1 0 10Q-1 1-8 0Q-1 0 0-10"/><path transform="translate(800 32)" d="M0-10Q1 0 8 0Q1 1 0 10Q-1 1-8 0Q-1 0 0-10"/><path transform="translate(909 150)" d="M0-10Q1 0 8 0Q1 1 0 10Q-1 1-8 0Q-1 0 0-10"/><path transform="translate(421 172)" d="M0-10Q1 0 8 0Q1 1 0 10Q-1 1-8 0Q-1 0 0-10"/><path transform="translate(580 30)" d="M0-10Q1 0 8 0Q1 1 0 10Q-1 1-8 0Q-1 0 0-10"/><path transform="translate(296 26)" d="M0-10Q1 0 8 0Q1 1 0 10Q-1 1-8 0Q-1 0 0-10"/></g>
+<g font-family="monospace" fill="#fff7ef"><text x="73" y="60" font-size="17" letter-spacing="4" fill="#96efe4">MOONFERRY  /  夜間部</text><text x="68" y="132" font-size="80" font-weight="bold">zerolyx</text><text x="74" y="175" font-size="18" fill="#ffcae0" letter-spacing="2">ROBOTICS  ×  CODE  ×  PHOTO</text></g>
+<g stroke="#29294e" stroke-width="6" stroke-linejoin="round"><path d="M643 130C627-10 831-10 819 130" fill="none" stroke="#99eae6" stroke-width="15"/>
+<path d="M655 100L653 37Q654 27 667 34L706 63Q733 58 757 63L798 34Q809 28 809 41L806 102Q842 188 731 188Q622 188 655 100" fill="#fff4e9"/>
+<path fill="#ffaecb" stroke="none" d="M667 79V49L691 68ZM795 79V49L771 68Z"/>
+<rect x="662" y="93" width="138" height="70" rx="34" fill="#323457"/>
+<path d="M687 126q9-18 18 0m52 0q9-18 18 0m-55 7q5 12 11 1q6 11 11-1" stroke="#98fff3" stroke-linecap="round" fill="none" stroke-width="5"/>
+<path d="M685 140h11m70 0h11" stroke="#ffb3ce" stroke-linecap="round"/>
+<rect x="626" y="99" rx="13" width="30" height="55" fill="#94e9e1"/><rect x="806" y="99" rx="13" width="30" height="55" fill="#94e9e1"/>
+<path d="M567 191H911" stroke="#b4b0e5" stroke-linecap="round"/>
+<rect x="675" y="169" width="40" height="24" rx="12" fill="#fff4e9"/><rect x="747" y="169" width="40" height="24" rx="12" fill="#fff4e9"/></g></svg>
